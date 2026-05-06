@@ -1,0 +1,36 @@
+{
+  "primary": {
+    "label": "primary (Q4_K_M)",
+    "model_path": "models/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+    "n_threads": 8,
+    "n_ctx": 2048,
+    "n_batch": 512,
+    "n_gpu_layers": 99,
+    "load_ms": 513.3,
+    "ttft_ms_p50": 191.5,
+    "ttft_ms_p95": 312.9,
+    "tpot_ms_p50": 68.33,
+    "tpot_ms_p95": 93.92,
+    "e2e_ms_p50": 4413.8,
+    "e2e_ms_p95": 6103.4,
+    "e2e_ms_p99": 6430.1,
+    "decode_rate_tok_s": 14.6
+  },
+  "compare": {
+    "label": "compare (Q3_K_L)",
+    "model_path": "models/Llama-3.2-3B-Instruct-Q3_K_L.gguf",
+    "n_threads": 8,
+    "n_ctx": 2048,
+    "n_batch": 512,
+    "n_gpu_layers": 99,
+    "load_ms": 233.5,
+    "ttft_ms_p50": 211.4,
+    "ttft_ms_p95": 306.7,
+    "tpot_ms_p50": 50.42,
+    "tpot_ms_p95": 68.92,
+    "e2e_ms_p50": 3385.8,
+    "e2e_ms_p95": 4542.3,
+    "e2e_ms_p99": 4566.1,
+    "decode_rate_tok_s": 19.8
+  }
+}

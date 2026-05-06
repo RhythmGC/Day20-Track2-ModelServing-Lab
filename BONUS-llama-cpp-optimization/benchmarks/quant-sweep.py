@@ -48,7 +48,7 @@ TIERS: dict[str, dict] = {
     "Llama-3.2-3B-Instruct": {
         "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
         "files": {
-            "Q2_K":   "Llama-3.2-3B-Instruct-Q2_K.gguf",
+            "Q3_K_L": "Llama-3.2-3B-Instruct-Q3_K_L.gguf",
             "Q4_K_M": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
             "Q5_K_M": "Llama-3.2-3B-Instruct-Q5_K_M.gguf",
             "Q6_K":   "Llama-3.2-3B-Instruct-Q6_K.gguf",

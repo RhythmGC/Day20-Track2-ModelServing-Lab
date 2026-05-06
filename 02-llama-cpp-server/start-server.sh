@@ -20,9 +20,11 @@ echo "    ctx       : $CTX"
 echo "    listening : http://0.0.0.0:8080"
 echo
 
-exec python -m llama_cpp.server \
-    --model "$MODEL" \
+exec llama-batched \
+    -m "$MODEL" \
     --host 0.0.0.0 --port 8080 \
-    --n_threads "$THREADS" \
-    --n_gpu_layers "$GPU_LAYERS" \
-    --n_ctx "$CTX"
+    -t "$THREADS" \
+    -ngl "$GPU_LAYERS" \
+    -c "$CTX" \
+    -np "$PARALLEL" \
+    --metrics
