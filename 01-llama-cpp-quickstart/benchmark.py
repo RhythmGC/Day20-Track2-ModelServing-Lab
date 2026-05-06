@@ -26,7 +26,7 @@ PROMPTS = [
     "Write a haiku about KV cache fragmentation.",
     "What is PagedAttention and why was it a 24x improvement?",
     "List three reasons goodput@SLO matters more than peak throughput.",
-    "Compare Q4_K_M vs Q2_K quantization in three bullets.",
+    "Compare Q4_K_M vs Q3_K_L quantization in three bullets.",
     "Why does FlashAttention give O(N) memory instead of O(N^2)?",
     "What's the difference between continuous batching and static batching?",
     "Sketch the steps of speculative decoding.",
@@ -195,7 +195,7 @@ def main() -> int:
     hw = load_hardware()
 
     primary = benchmark_model("primary (Q4_K_M)", active["primary_model"], hw)
-    compare = benchmark_model("compare (Q2_K)", active["compare_model"], hw)
+    compare = benchmark_model("compare (Q3_K_L)", active["compare_model"], hw)
 
     out_dir = Path("benchmarks")
     out_dir.mkdir(exist_ok=True)
